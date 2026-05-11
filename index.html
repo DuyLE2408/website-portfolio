@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Cá Nhân | [Tên Của Bạn]</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome để dùng icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Nút chuyển đổi Giao diện Sáng/Tối -->
+    <div class="theme-switch-wrapper">
+        <label class="theme-switch" for="checkbox">
+            <input type="checkbox" id="checkbox" />
+            <div class="slider round">
+                <i class="fas fa-moon"></i>
+                <i class="fas fa-sun"></i>
+            </div>
+        </label>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header>
+        <nav>
+            <div class="logo">PORTFOLIO<span>.</span></div>
+            <ul>
+                <li><a href="#hero">Trang chủ</a></li>
+                <li><a href="#about">Giới thiệu</a></li>
+                <li><a href="#skills">Kỹ năng</a></li>
+                <li><a href="#projects">Dự án</a></li>
+                <li><a href="#contact">Liên hệ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1>Chào, mình là <span class="highlight">[Họ Tên Của Bạn]</span></h1>
+            <p class="role">UI/UX Designer & Web Developer</p>
+            <p class="tagline">"Biến ý tưởng thành trải nghiệm số khác biệt và đầy cảm hứng."</p>
+            <a href="#projects" class="btn-primary">Xem dự án của mình</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2 class="section-title">Về Bản Thân</h2>
+        <div class="about-container">
+            <div class="about-text">
+                <p>Mình là một sinh viên chuyên ngành Công nghệ thông tin với niềm đam mê mãnh liệt trong việc tạo ra các giải pháp công nghệ hữu ích.</p>
+                <p><strong>Định hướng nghề nghiệp:</strong> Trở thành một Full-stack Developer chuyên nghiệp, tập trung vào tối ưu hóa trải nghiệm người dùng và xây dựng hệ thống ổn định.</p>
+                <div class="about-info">
+                    <p><i class="fas fa-envelope"></i> email@example.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> TP. Hồ Chí Minh, Việt Nam</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills/Experience Section -->
+    <section id="skills" class="skills">
+        <h2 class="section-title">Kỹ năng & Kinh nghiệm</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <i class="fab fa-html5"></i>
+                <h3>Front-end</h3>
+                <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+                <p>HTML, CSS, JavaScript, React</p>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-code"></i>
+                <h3>Back-end</h3>
+                <div class="progress-bar"><div class="progress" style="width: 75%;"></div></div>
+                <p>Node.js, Python, MySQL</p>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-paint-brush"></i>
+                <h3>Design</h3>
+                <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+                <p>Figma, Photoshop, AI Tooling</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <h2 class="section-title">Dự án Tiêu biểu</h2>
+        <div class="project-grid">
+            <!-- Project 1 -->
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="https://picsum.photos/400/250?random=1" alt="Project 1">
+                    <!-- Bạn có thể thay link ảnh bằng ảnh tạo từ AI như Midjourney/DALL-E -->
+                </div>
+                <div class="project-info">
+                    <h3>Hệ thống Quản lý Học tập</h3>
+                    <p>Ứng dụng web giúp sinh viên theo dõi lộ trình học tập và bài tập về nhà.</p>
+                    <p><strong>Vai trò:</strong> Lập trình viên chính (Frontend & Backend)</p>
+                    <div class="tags"><span>React</span> <span>Firebase</span></div>
+                </div>
+            </div>
+            <!-- Project 2 -->
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="https://picsum.photos/400/250?random=2" alt="Project 2">
+                </div>
+                <div class="project-info">
+                    <h3>Ứng dụng Smart Home UI</h3>
+                    <p>Thiết kế giao diện điều khiển thiết bị thông minh trong gia đình.</p>
+                    <p><strong>Vai trò:</strong> UI/UX Designer</p>
+                    <div class="tags"><span>Figma</span> <span>AI Design</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Kết nối với mình</h2>
+        <div class="contact-container">
+            <p>Bạn có dự án thú vị? Đừng ngần ngại liên hệ để chúng ta cùng thực hiện!</p>
+            <div class="contact-links">
+                <a href="mailto:yourname@email.com" class="contact-item"><i class="fas fa-paper-plane"></i> Email cho mình</a>
+                <a href="#" class="contact-item"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                <a href="#" class="contact-item"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+            <form class="contact-form">
+                <input type="text" placeholder="Tên của bạn" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Tin nhắn của bạn" rows="5" required></textarea>
+                <button type="submit" class="btn-primary">Gửi tin nhắn</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 [Tên Của Bạn]. Thiết kế với <i class="fas fa-heart"></i></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
